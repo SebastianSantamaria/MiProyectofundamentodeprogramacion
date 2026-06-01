@@ -1,0 +1,17 @@
+{
+  "name": "desafio_final",
+  "version": "1.0.0",
+  "description": "Proyecto web de catering Sabores de Ensueño",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "GRUPO 2",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
